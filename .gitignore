@@ -1,0 +1,10 @@
+# Personal config, logs & history
+config.json
+history.jsonl
+proofing_history.jsonl
+*.log
+
+# Compiled binaries & large dictionary data (attached to GitHub Releases)
+GermanPalette.exe
+*.db
+offline_dictionary.json
